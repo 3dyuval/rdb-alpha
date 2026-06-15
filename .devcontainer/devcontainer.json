@@ -2,6 +2,10 @@
   "name": "RDB Alpha",
   "dockerFile": "../Dockerfile",
   "workspaceFolder": "/workspace/project",
+  "appPort": [3450],
+  "mounts": [
+    "source=${localWorkspaceFolder},target=/workspace/project,type=bind"
+  ],
   "customizations": {
     "vscode": {
       "extensions": [
